@@ -1,21 +1,20 @@
 ## Hello! 👋
-My name is Evan Owens, and I am a second year Computer Engineering Student at the University of British Columbia. I am passionate about the hardware/software intersection, and hope to become a firmware/embedded software engineer. Here you can find some of my recent projects and work!
+My name is Evan Owens, and I am a third year Computer Engineering Student at the University of British Columbia. I am passionate about embedded systems, firmware development, and semiconductors. I currently work at Intel as a Firmware Engineer Intern, where I have gained hands on experience writing hardware interfacing firmware applications and drivers for microcontroller cores. I also lead the Embedded Systems team at UBC Solar, in writing safety critical embedded software for a Fourth Generation solar car. 
 
 ## Recent Work
+### [UBC Solar](https://github.com/UBC-Solar/firmware_v4)
+I am currently the Embedded Lead of UBC Solar. I lead a team of 5 in writing drive control, and telemetry firmware across four ECUs on a Solar Car. Recently, I have been focused on transitioning our team's build system and development environment to CMake and VS Code. I have also been updating our team's development flows to better match that of industry, including automated builds, unit tests, standarized debugging via JLink, and enforced code formatting. 
+
+Previously, I have worked on telemetry firmware to log and transmit CAN messages OTA, drive control state machines, and common code libraries such a FreeRTOS based CAN Communication layer and a Debug Print Library, that are used on multiple ECUs.
+
 ### [EvanRTOS](https://github.com/EvanO12/EvanRTOS)
 EvanRTOS is a custom Real Time Operating System built for ARM Cortex-M microcontrollers. It features a pre-emptive, Priority-Based Scheduler, Counting Semaphores, and Message Queues. It also supports task timeouts, and FPU context perservation during context switches.
-
-### [UBC Solar](https://github.com/UBC-Solar/firmware_v3)
-I am an active member of the Embedded Software subteam of UBC Solar, an engineering design team building and racing solar powered cars. Currently, I am working on our Telemetry System, predominately on the firmware side, to ensure robust data collection from our car, Brightside.
 
 ### [Bootloader Prototype](https://github.com/EvanO12/Bootloader-Proto)
 A custom bootloader prototype built on the STM32 F411RE microcontroller. It allows for the external flashing of the Microcontroller with new binaries over UART, from a host Application written in Python. This project was designed in order to gain the skills and expertise to integrate a full, proper bootloader at UBC Solar. In the near future, we plan to use this as a basis of a CAN Bus and perhaps even OTA bootloader for all the electronic control units on our car.
 
-### ProCrastination Android App (link coming soon)
-ProCrastination is an Android Application with the goal of reducing procrastination amongst students. It does this by providing the users with an mechanism to record their study sessions, and compete against their friends. Students can join custom groups, and see their study performance against their peers on the leaderboard. Studying for longer is better, but if the user tries to leave the app at any time, a strike is added to their study session. This project was made in collaboration with other students in the CPEN 221 Software Construction Class at UBC.
-
 ### Other
-I've also worked on Autonomous Claw Algorithms for an Arduino Powered Robotic Claw, built a Turing Complete RISC Machine in SystemVerilog, and worked on a Java based Image Processing program, all in my coursework at UBC.
+I've also built Autonomous Claw Algorithms for an Arduino Powered Robotic Claw, a Turing Complete RISC Machine in SystemVerilog, a Java based Image Processing program, and an System Verilog based IPod device, all in my Computer Engineering course wwork at UBC.
 
 ### Contact
 If you have any questions, please do not heisitate to contact me. You can email me at [evancdowens@gmail.com](mailto:evancdowens@gmail.com) or connect with me on LinkedIn [here](https://www.linkedin.com/in/evan-owens-62594128b/)
