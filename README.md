@@ -1,5 +1,7 @@
 ## Hello! 👋
-My name is Evan Owens, and I am a third year Computer Engineering Student at the University of British Columbia. I am passionate about embedded systems, firmware development, and the semiconductor industry. I currently work at Intel as a Firmware Engineer Intern, where I have gained experience writing hardware interfacing firmware applications and drivers for microcontroller cores. I also lead the Embedded Systems team at UBC Solar, in writing safety critical embedded software for our Fourth Generation solar car. 
+My name is Evan Owens, and I am a third year Computer Engineering Student at the University of British Columbia. I am passionate about embedded systems, firmware development, and the semiconductor industry. 
+
+I currently work at Intel as a Firmware Engineer Intern, where I have gained experience writing hardware interfacing firmware applications and drivers for microcontroller cores. I also lead the Embedded Systems team at UBC Solar, in writing safety critical embedded software for our Fourth Generation solar car. 
 
 ## Recent Work
 ### [UBC Solar](https://github.com/UBC-Solar/firmware_v4)
