@@ -5,7 +5,7 @@ I previously worked for a year at Intel as a Firmware Engineer Intern, where I g
 
 ## Past Work
 ### [UBC Solar](https://github.com/UBC-Solar/firmware_v4)
-I was the Embedded Lead of UBC Solar from June 2025 - August 2026. I led a team of 5 in writing drive control, and telemetry firmware across four ECUs on a solar car. I lead our team's transition to a new build system and development environment, using CMake and VS Code. I also spent time working on the team's development flows to better match that of industry, including automated builds, unit testing, standarized debugging via JLink, and enforced code formatting.  
+I was the Embedded Lead of UBC Solar from June 2025 - August 2026. I led a team of 5 in writing drive control, and telemetry firmware across four ECUs on a solar car. I led our team's transition to a new build system and development environment, using CMake and VS Code. I also spent time working on the team's development flows to better match that of industry, including automated builds, unit testing, standarized debugging via JLink, and enforced code formatting.  
 
 Before that, as a member of the team, I worked on telemetry firmware to log and transmit CAN messages OTA, drive control state machines, and common code libraries such as a FreeRTOS based CAN Communication layer and a Debug Print library.
 
