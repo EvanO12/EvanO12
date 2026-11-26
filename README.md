@@ -10,7 +10,7 @@ I was the Embedded Lead of UBC Solar from June 2025 - August 2026. I led a team 
 Before that, as a member of the team, I worked on telemetry firmware to log and transmit CAN messages OTA, drive control state machines, and common code libraries such as a FreeRTOS based CAN Communication layer and a Debug Print library.
 
 ### [EvanRTOS](https://github.com/EvanO12/EvanRTOS)
-EvanRTOS is a custom Real Time Operating System built for ARM Cortex-M microcontrollers. It features a pre-emptive, Priority-Based Scheduler, Counting Semaphores, and Message Queues. It also supports task timeouts, and FPU context perservation during context switches.
+EvanRTOS is a custom Real Time Operating System built for ARM Cortex-M microcontrollers. It features a pre-emptive, Priority-Based Scheduler, Counting Semaphores, and Message Queues. It also supports task timeouts, and FPU context perservation during context switches. In the time since I did this project - I have learned a lot, and would do a lot of things differently. I am currently working on rewriting it in Rust (both to improve it, and to learn Rust).
 
 ### [Bootloader Prototype](https://github.com/EvanO12/Bootloader-Proto)
 A custom bootloader prototype built on the STM32 F411RE microcontroller. It allows for the external flashing of the Microcontroller with new binaries over UART, from a host application written in Python. This project was designed in order to gain the skills and expertise to integrate a full, proper bootloader at UBC Solar. In the near future, we plan to use this as a basis of a CAN Bus and perhaps even OTA bootloader for all the electronic control units on our car.
